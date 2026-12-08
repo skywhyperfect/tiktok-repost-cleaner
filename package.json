@@ -1,0 +1,11 @@
+{
+  "name": "tiktok-repost-cleaner",
+  "version": "1.0.0",
+  "description": "Удаляет все репосты в TikTok из терминала",
+  "type": "module",
+  "bin": { "tiktok-repost-cleaner": "./index.js" },
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "dependencies": { "playwright-core": "^1.49.0" }
+}
